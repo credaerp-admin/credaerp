@@ -319,7 +319,7 @@ document.addEventListener('DOMContentLoaded', () => {
                     originalEl.textContent      = `₹${ORIGINALS_YEARLY[plan].toLocaleString('en-IN')} if billed quarterly`;
                     originalEl.style.visibility = 'visible';
                     const savingsPercent = Math.round((1 - prices[plan] / ORIGINALS_YEARLY[plan]) * 100);
-                    trialEl.textContent         = `🎉 Special 1st-year purchase discount (save ${savingsPercent}% vs quarterly)`;
+                    trialEl.textContent         = `🎉 Annual plan — save ${savingsPercent}% vs quarterly billing`;
                     equivalentEl.textContent    = `₹${Math.round(prices[plan] / 12).toLocaleString('en-IN')}/month equivalent on annual billing`;
                     equivalentEl.style.visibility = 'visible';
                 } else {
