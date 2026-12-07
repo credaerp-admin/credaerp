@@ -252,7 +252,7 @@ document.addEventListener('DOMContentLoaded', () => {
                             <ul style="color: var(--text-secondary); font-size: 0.84rem; padding-left: 1.2rem; line-height: 1.6; margin: 0;">
                                 <li>Our representative will reach out on <strong>${whatsappNumber}</strong> within 2 hours.</li>
                                 <li>We provide the exact installer configured for your specific counter requirements.</li>
-                                <li>We assist with 5-minute inventory/medicine catalog import and activate your free 3-month trial license.</li>
+                                <li>We assist with 5-minute inventory/medicine catalog import and activate your limited-time free trial license.</li>
                             </ul>
                         </div>
                         
@@ -319,13 +319,13 @@ document.addEventListener('DOMContentLoaded', () => {
                     originalEl.textContent      = `₹${ORIGINALS_YEARLY[plan].toLocaleString('en-IN')} if billed quarterly`;
                     originalEl.style.visibility = 'visible';
                     const savingsPercent = Math.round((1 - prices[plan] / ORIGINALS_YEARLY[plan]) * 100);
-                    trialEl.textContent         = `🎉 Annual plan — save ${savingsPercent}% vs quarterly billing`;
+                    trialEl.textContent         = `🎉 Special 1st-year purchase discount (save ${savingsPercent}% vs quarterly)`;
                     equivalentEl.textContent    = `₹${Math.round(prices[plan] / 12).toLocaleString('en-IN')}/month equivalent on annual billing`;
                     equivalentEl.style.visibility = 'visible';
                 } else {
                     originalEl.textContent      = '';
                     originalEl.style.visibility = 'hidden';
-                    trialEl.textContent         = '✨ 3 months free trial, then billed quarterly';
+                    trialEl.textContent         = '✨ Limited-time free trial, then billed quarterly';
                     equivalentEl.textContent    = '';
                     equivalentEl.style.visibility = 'hidden';
                 }
